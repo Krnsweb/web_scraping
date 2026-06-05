@@ -1,0 +1,5 @@
+pandas
+selenium
+gspread
+gspread-dataframe
+beautifulsoup4
